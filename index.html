@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CSS Container Queries - Product Cards</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="page">
+
+        <!-- Page Header -->
+
+        <header class="page-header">
+
+            <p class="eyebrow">
+                CSS CONTAINER QUERIES
+            </p>
+
+            <h1>
+                Responsive Product Components
+            </h1>
+
+            <p>
+                These product cards respond to the width of their
+                own containers rather than the browser viewport.
+            </p>
+
+        </header>
+
+
+        <!-- =========================
+             DEMO AREA
+        ========================== -->
+
+        <section class="demo-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>WIDE CONTAINER</span>
+
+                    <h2>
+                        Product Card
+                    </h2>
+                </div>
+
+                <small>
+                    Container: 100%
+                </small>
+
+            </div>
+
+
+            <!-- Wide Parent Container -->
+
+            <div class="product-container wide-container">
+
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <span>NEW</span>
+
+                        <div class="product-placeholder">
+                            🎧
+                        </div>
+                    </div>
+
+
+                    <div class="product-content">
+
+                        <p class="product-category">
+                            AUDIO
+                        </p>
+
+                        <h3>
+                            Wireless Headphones
+                        </h3>
+
+                        <p class="product-description">
+                            Premium wireless headphones with
+                            active noise cancellation and
+                            long-lasting battery life.
+                        </p>
+
+
+                        <div class="product-bottom">
+
+                            <strong class="price">
+                                ₹4,999
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             NARROW CONTAINER
+        ========================== -->
+
+        <section class="demo-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>NARROW CONTAINER</span>
+
+                    <h2>
+                        Same Product Component
+                    </h2>
+
+                </div>
+
+                <small>
+                    Container: 50%
+                </small>
+
+            </div>
+
+
+            <!-- Narrow Parent Container -->
+
+            <div class="product-container narrow-container">
+
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <span>NEW</span>
+
+                        <div class="product-placeholder">
+                            🎧
+                        </div>
+
+                    </div>
+
+
+                    <div class="product-content">
+
+                        <p class="product-category">
+                            AUDIO
+                        </p>
+
+                        <h3>
+                            Wireless Headphones
+                        </h3>
+
+                        <p class="product-description">
+                            Premium wireless headphones with
+                            active noise cancellation and
+                            long-lasting battery life.
+                        </p>
+
+
+                        <div class="product-bottom">
+
+                            <strong class="price">
+                                ₹4,999
+                            </strong>
+
+                            <button>
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             TWO COLUMN DEMO
+        ========================== -->
+
+        <section class="comparison-section">
+
+            <div class="section-heading">
+
+                <span>
+                    REAL-WORLD EXAMPLE
+                </span>
+
+                <h2>
+                    Same Component, Different Spaces
+                </h2>
+
+                <p>
+                    Both cards use the same HTML and CSS.
+                    Their layout changes because their parent
+                    containers have different widths.
+                </p>
+
+            </div>
+
+
+            <div class="product-grid">
+
+                <div class="product-container">
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                ⌚
+                            </div>
+                        </div>
+
+                        <div class="product-content">
+
+                            <p class="product-category">
+                                WEARABLE
+                            </p>
+
+                            <h3>
+                                Smart Watch
+                            </h3>
+
+                            <p class="product-description">
+                                Track your fitness, notifications
+                                and daily activity.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="price">
+                                    ₹2,999
+                                </strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="product-container">
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <div class="product-placeholder">
+                                💻
+                            </div>
+                        </div>
+
+                        <div class="product-content">
+
+                            <p class="product-category">
+                                COMPUTING
+                            </p>
+
+                            <h3>
+                                Laptop Stand
+                            </h3>
+
+                            <p class="product-description">
+                                Adjustable aluminium stand for
+                                a comfortable workspace.
+                            </p>
+
+                            <div class="product-bottom">
+
+                                <strong class="price">
+                                    ₹1,499
+                                </strong>
+
+                                <button>
+                                    Add to Cart
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EXPLANATION
+        ========================== -->
+
+        <section class="info-section">
+
+            <p class="eyebrow">
+                HOW IT WORKS
+            </p>
+
+            <h2>
+                Container Query vs Media Query
+            </h2>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+
+                    <h3>
+                        Media Query
+                    </h3>
+
+                    <p>
+                        Responds to the size of the browser
+                        viewport.
+                    </p>
+
+                    <code>
+                        @media (max-width: 700px)
+                    </code>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <h3>
+                        Container Query
+                    </h3>
+
+                    <p>
+                        Responds to the size of the component's
+                        parent container.
+                    </p>
+
+                    <code>
+                        @container (min-width: 500px)
+                    </code>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
